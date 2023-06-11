@@ -10,7 +10,7 @@
 
 * [`useState`](https://react.dev/reference/react/useState) เป็นฟังก์ชันที่ช่วยให้คุณสร้างตัวแปรสถานะภายในคอมโพเนนท์ ตัวแปรนี้สามารถถูกเปลี่ยนแปลงและอัปเดตได้ตลอดเวลาที่คอมโพเนนท์นั้นถูกใช้งาน
 
-* [`useReducer`](https://react.dev/reference/react/useReducer)เป็นฮุกที่ช่วยจัดการกับสถานะซับซ้อนของคอมโพเนนท์ด้วยวิธีการที่คล้ายกับ Redux, ซึ่งเป็นแนวคิดที่นิยมในการจัดการสถานะภายในแอพพลิเคชั่น React โดยภายใน[ฟังก์ชัน reducer](https://react.dev/learn/extracting-state-logic-into-a-reducer) จะถูกกำหนดว่าการอัปเดตสถานะจะเกิดขึ้นอย่างไรตามกิจกรรมหรือ "action" ที่เกิดขึ้น
+* [`useReducer`](https://react.dev/reference/react/useReducer) เป็นฮุกที่ช่วยจัดการกับสถานะซับซ้อนของคอมโพเนนท์ด้วยวิธีการที่คล้ายกับ Redux, ซึ่งเป็นแนวคิดที่นิยมในการจัดการสถานะภายในแอพพลิเคชั่น React โดยภายใน[ฟังก์ชัน reducer](https://react.dev/learn/extracting-state-logic-into-a-reducer) จะถูกกำหนดว่าการอัปเดตสถานะจะเกิดขึ้นอย่างไรตามกิจกรรมหรือ "action" ที่เกิดขึ้น
 
 ```jsx
 function ImageGallery() {
